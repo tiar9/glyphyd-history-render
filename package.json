@@ -1,0 +1,12 @@
+{
+  "name": "glyphyd-history-render",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "render": "node render.mjs" },
+  "dependencies": {
+    "three": "0.170.0",
+    "playwright": "1.49.1",
+    "vite": "6.0.5"
+  }
+}

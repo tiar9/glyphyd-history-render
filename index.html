@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glyphyd — Roman Empire</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#07121b}
+body{font-family:Georgia,'Times New Roman',serif;color:#f4ead7}
+#stage{position:relative;width:100vw;height:100vh;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#1b3945 0%,#0b1c27 52%,#050b12 100%)}
+canvas{display:block;width:100%;height:100%}
+.vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(3,9,15,.72),transparent 23%,transparent 65%,rgba(3,9,15,.86)),radial-gradient(ellipse,transparent 45%,rgba(0,0,0,.45))}
+.top{position:absolute;top:7%;left:8%;right:8%;display:flex;justify-content:space-between;font:600 22px Arial,sans-serif;letter-spacing:5px;color:#d5b979}
+.kicker{font:600 19px Arial,sans-serif;letter-spacing:4px;color:#d8bd80;text-transform:uppercase;margin-bottom:24px}
+.caption{position:absolute;left:8%;right:8%;bottom:10%;text-shadow:0 4px 24px #000}
+h1{font-size:82px;line-height:.98;margin:0 0 22px;font-weight:500;letter-spacing:-2px}
+p{font:28px/1.4 Arial,sans-serif;color:#d9e0dc;margin:0;max-width:850px}
+.date{position:absolute;top:17%;left:8%;font:600 25px Arial,sans-serif;letter-spacing:3px;color:#e8d3a3}
+.progress{position:absolute;left:8%;right:8%;bottom:5%;height:3px;background:#ffffff30}
+#bar{height:100%;width:0;background:#d5b979}
+</style></head>
+<body><div id="stage">
+<div class="top"><span>GLYPHYD</span><span>HISTORY IN MOTION</span></div>
+<div class="date" id="date"></div>
+<div class="caption"><div class="kicker" id="kicker"></div><h1 id="title"></h1><p id="desc"></p></div>
+<div class="vignette"></div><div class="progress"><div id="bar"></div></div>
+</div><script type="module" src="/src.js"></script></body></html>
