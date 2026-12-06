@@ -1,0 +1,30 @@
+
+name: Render Roman Empire Short
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm install
+      - run: npx playwright install --with-deps chromium
+      - run: npm run render
+      - uses: actions/upload-artifact@v4
+        with:
+          name: glyphyd-roman-empire-short
+          path: output/roman-empire-30s.mp4
+          if-no-files-found: error
+          retention-days: 14
